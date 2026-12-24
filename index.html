@@ -165,7 +165,7 @@
         <div class="mb-6">
           <p class="text-xs font-semibold tracking-widest text-amber-700 uppercase mb-1">Interactive Budget</p>
           <h2 class="text-2xl sm:text-3xl font-bold text-stone-900">住宿選擇與總預算試算</h2>
-          <p class="text-sm text-stone-600 mt-1">半島房價依 2026/12/21 早盤查詢，氹仔房價為暫估基準（12/26–12/28 兩晚含稅）；點選飯店與拖動滑桿即可即時試算總花費。</p>
+          <p class="text-sm text-stone-600 mt-1">已拍板入住<strong>氹仔澳門駿龍酒店</strong>（2026/12/24 查價 2 晚含稅 NT$6,372）；點選飯店與拖動滑桿即可即時試算總花費。</p>
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
@@ -174,9 +174,16 @@
             <div>
               <h3 class="text-sm font-bold text-stone-800 mb-3 flex items-center gap-1.5">
                 <i data-lucide="bed-double" class="w-4 h-4 text-amber-700"></i>
-                選擇 2 晚住宿（氹仔／澳門半島）
+                選擇 2 晚住宿（已拍板：氹仔駿龍酒店｜可切換比較其他候選）
               </h3>
               <div id="hotel-options" class="space-y-2.5"></div>
+            </div>
+
+            <div class="bg-amber-50/80 border border-amber-200 rounded-2xl p-4 text-xs text-amber-950 leading-relaxed flex items-start gap-2.5">
+              <i data-lucide="alert-circle" class="w-4 h-4 text-amber-700 shrink-0 mt-0.5"></i>
+              <div>
+                <strong>駿龍酒店訂房與入住提醒：</strong>目前已過免費取消期限，下單務必確認「<strong>保證禁菸房</strong>」並備註高樓層；辦理入住需付 <strong>MOP 500 押金</strong>（建議準備現金，退房當場退還）。
+              </div>
             </div>
 
             <div class="bg-white border border-stone-200 rounded-2xl p-5 shadow-sm space-y-4">
@@ -228,7 +235,7 @@
 
             <div class="bg-stone-800/80 rounded-xl p-3.5 text-xs text-stone-300 leading-relaxed flex items-start gap-2">
               <i data-lucide="info" class="w-4 h-4 text-amber-400 shrink-0 mt-0.5"></i>
-              <span>匯率以約 <strong>1 HKD ≈ 4.226 TWD</strong> 估算。婚宴紅包與賭場體驗金皆建議預備<strong>港幣現鈔</strong>；房價為 12/21 早盤即時查價，實際以下單當下為準。</span>
+              <span>匯率以約 <strong>1 HKD ≈ 4.226 TWD</strong> 估算。婚宴紅包與賭場體驗金建議預備<strong>港幣現鈔</strong>，駿龍入住押金 <strong>MOP 500</strong>（退房退還）建議現金；房價依 12/24 查詢為準。</span>
             </div>
           </div>
         </div>
@@ -256,17 +263,29 @@
           <h2 class="text-2xl sm:text-3xl font-bold text-stone-900">澳門實用速查卡</h2>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
           <div class="bg-white border border-stone-200 rounded-2xl p-5 shadow-sm">
             <div class="w-9 h-9 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center mb-3">
               <i data-lucide="bus" class="w-5 h-5"></i>
             </div>
-            <h3 class="font-bold text-stone-900 mb-2">交通與車資</h3>
+            <h3 class="font-bold text-stone-900 mb-2">交通與發財車時刻</h3>
             <ul class="text-sm text-stone-600 space-y-1.5 leading-relaxed">
-              <li>• <strong>巴士</strong>：現金 <strong>MOP 6</strong>（不找零）；澳門通一般路線 <strong>MOP 3</strong>。</li>
-              <li>• <strong>計程車</strong>：起跳 1.6 km <strong>MOP 21</strong>，之後每 220 m MOP 2；機場上車加收 <strong>MOP 8</strong>。</li>
-              <li>• <strong>輕軌氹仔線</strong>：君怡旁「馬會站」可直達機場、路氹與半島媽閣站（單程 <strong>MOP 6–12</strong>）。</li>
-              <li>• 善用飯店免費接駁車（如金沙、威尼斯人）或跨海巴士 11／26A／33 省車資。</li>
+              <li>• <strong>巴士</strong>：現金 <strong>MOP 6</strong>（不找零）；澳門通 <strong>MOP 3</strong>。</li>
+              <li>• <strong>計程車</strong>：起跳 1.6 km <strong>MOP 21</strong>（機場 +MOP 8）；婚宴散場雅辰回氹仔約 15 分鐘（<strong>MOP 80–100</strong>）。</li>
+              <li>• <strong>輕軌氹仔線</strong>：駿龍步行 5 分鐘至「馬會站」，直達機場、路氹與媽閣站（<strong>MOP 6–12</strong>）。</li>
+              <li>• <strong>免費發財車</strong>：金沙 ⇄ 威尼斯人西翼大堂 <strong>11:00–21:30</strong>（每 17–20 分鐘一班）。</li>
+            </ul>
+          </div>
+
+          <div class="bg-white border border-stone-200 rounded-2xl p-5 shadow-sm">
+            <div class="w-9 h-9 rounded-xl bg-sky-100 text-sky-800 flex items-center justify-center mb-3">
+              <i data-lucide="wifi" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-bold text-stone-900 mb-2">行動網路（台哥大原號漫遊）</h3>
+            <ul class="text-sm text-stone-600 space-y-1.5 leading-relaxed">
+              <li>• <strong>中港澳總量型（15 日）</strong>：1GB NT$149 ／ <strong>2GB NT$249</strong> ／ <strong>5GB NT$499</strong>（加購 500MB NT$79）；日租 NT$199/日。</li>
+              <li>• <strong>優點</strong>：免換卡、免香港實名制、走台灣 IP 不擋 AI 工具。</li>
+              <li>• <strong>必做設定</strong>：出發前 App 預約 12/26 生效，並<strong>開啟「VoLTE」與「數據漫遊」</strong>（港澳已關閉 3G）。</li>
             </ul>
           </div>
 
@@ -274,11 +293,35 @@
             <div class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-800 flex items-center justify-center mb-3">
               <i data-lucide="banknote" class="w-5 h-5"></i>
             </div>
-            <h3 class="font-bold text-stone-900 mb-2">港幣與澳幣使用</h3>
+            <h3 class="font-bold text-stone-900 mb-2">港幣、澳幣與押金</h3>
             <ul class="text-sm text-stone-600 space-y-1.5 leading-relaxed">
-              <li>• 台灣直接換<strong>港幣（HKD）</strong>最方便，澳門多數店家與婚宴紅包皆通用。</li>
-              <li>• 一般店家收港幣常視為 <strong>1:1</strong> 找澳幣（MOP），小額無感但建議零錢在澳門花完。</li>
-              <li>• <strong>瑪嘉烈蛋撻只收現金</strong>，記得隨身留點小額紙鈔。</li>
+              <li>• 台灣換<strong>港幣（HKD）</strong>最方便，多數店家與婚宴紅包通用（常 1:1 找澳幣 MOP）。</li>
+              <li>• <strong>駿龍酒店押金 MOP 500</strong>：建議準備現金，退房當場退還。</li>
+              <li>• <strong>瑪嘉烈蛋撻只收現金</strong>，留小額紙鈔；澳幣零錢離境前花完。</li>
+            </ul>
+          </div>
+
+          <div class="bg-white border border-stone-200 rounded-2xl p-5 shadow-sm">
+            <div class="w-9 h-9 rounded-xl bg-orange-100 text-orange-800 flex items-center justify-center mb-3">
+              <i data-lucide="croissant" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-bold text-stone-900 mb-2">葡式蛋塔帶回台灣攻略</h3>
+            <ul class="text-sm text-stone-600 space-y-1.5 leading-relaxed">
+              <li>• <strong>價格</strong>：安德魯、瑪嘉烈約 <strong>MOP 11/顆</strong>、6 顆盒裝 <strong>MOP 65</strong>。</li>
+              <li>• <strong>購買點</strong>：<strong>機場買不到！</strong>建議 12/28 約 <strong>17:00</strong> 於安德魯官也街店（09:00–21:00）或威尼斯人店（10:00–22:30）購買，<strong>手提上機</strong>。</li>
+              <li>• <strong>保存與回烤</strong>：室溫 1 天／冷藏 3–4 天（壓線到 1/1）／冷凍 1–2 週；氣炸鍋或烤箱 <strong>160–180°C 烤 3–5 分鐘</strong>（勿微波）。</li>
+            </ul>
+          </div>
+
+          <div class="bg-white border border-stone-200 rounded-2xl p-5 shadow-sm">
+            <div class="w-9 h-9 rounded-xl bg-red-100 text-red-800 flex items-center justify-center mb-3">
+              <i data-lucide="shield-alert" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-bold text-stone-900 mb-2">伴手禮＆海關無肉雷區</h3>
+            <ul class="text-sm text-stone-600 space-y-1.5 leading-relaxed">
+              <li>• <strong>耐放無肉推薦</strong>：晃記／鉅記<strong>無肉杏仁餅</strong>、永吉<strong>甘草檸檬</strong>、車厘哥夫花生紐結糖、鉅記花生脆糖。</li>
+              <li>• <strong>非食物好物</strong>：葡式磁磚杯墊、<strong>復古雙語路牌磁鐵</strong>、城市星巴克杯、波特酒（託運免稅 1.5L）。</li>
+              <li>• <strong class="text-red-700">嚴禁帶回台（首犯罰 20 萬／再犯 100 萬）</strong>：肉乾、肉鬆蛋捲、鳳凰捲、肉切酥、含肉杏仁餅、雞仔餅、半熟／生乳甜點。</li>
             </ul>
           </div>
 
@@ -291,7 +334,7 @@
               <li>• 法定滿 <strong>21 歲</strong>入場，帶<strong>護照</strong>備查；室內冷氣強，記得帶薄外套。</li>
               <li>• 場內<strong>全程禁拍錄影</strong>，也別在賭桌旁講電話。</li>
               <li>• <strong>只收港幣（HKD）</strong>；新手推薦老虎機或電子百家樂（門檻低）。</li>
-              <li>• 現金請放桌上讓荷官換籌碼，別直接塞手上；預設娛樂金，贏回本金就收手。</li>
+              <li>• 現金放桌上讓荷官換籌碼；設好娛樂金，贏回本金就收手。</li>
             </ul>
           </div>
         </div>
@@ -312,15 +355,15 @@
   <script>
     const HKD_TO_TWD = 4.226;
     const FLIGHT_COST = 7980;
-    const STORAGE_KEY = 'macau_trip_2026_state_v2';
+    const STORAGE_KEY = 'macau_trip_2026_state_v3';
 
     const HOTELS = [
-      { id: 'grandview', name: '澳門君怡酒店', en: 'Grandview Hotel Macau', stars: 4, rating: 4.1, reviews: '1.4K', nightly: 3000, total: 6000, badge: '目前預設・氹仔', note: '氹仔柯維納馬路、輕軌馬會站旁；近機場、官也街與路氹金光大道（房價暫估，可依實際訂房調整）。' },
-      { id: 'granddragon', name: '澳門駿龍酒店', en: 'Grand Dragon Hotel', stars: 4, rating: 4.1, reviews: '1.3K', nightly: 2900, total: 5800, badge: '氹仔備選', note: '就在君怡酒店旁、近官也街與馬會輕軌站；氹仔住宿高 CP 值備選（房價暫估，可依實際訂房調整）。' },
+      { id: 'granddragon', name: '澳門駿龍酒店', en: 'Grand Dragon Hotel', stars: 4, rating: 4.2, reviews: 'Booking 8.6／Trip 9.3', nightly: 3186, total: 6372, badge: '拍板入住・氹仔', note: '氹仔沙維斯街 36–58 號（2021 翻修）；樓下 24H 超市超商、步行 5 分至輕軌馬會站；已過免費取消，務必確認保證禁菸高樓層，入住押金 MOP 500 現金（退房退還）。' },
+      { id: 'grandview', name: '澳門君怡酒店', en: 'Grandview Hotel Macau', stars: 4, rating: 4.1, reviews: '1.4K', nightly: 3148, total: 6296, badge: '已排除・氹仔', note: '12/24 NT$3,148/晚；近馬會輕軌站，但禁菸樓層少、吸菸房與菸味風險高而排除。' },
+      { id: 'royal', name: '澳門皇都酒店', en: 'Hotel Royal Macau', stars: 5, rating: 4.3, reviews: '1.8K', nightly: 3257, total: 6514, badge: '已排除・半島', note: '12/24 NT$3,257/晚；官方 5 星 CP 值高、近東望洋燈塔，但為半島動線。' },
+      { id: 'harbourview', name: '勵庭海景酒店', en: 'Harbourview Hotel', stars: 4, rating: 4.3, reviews: '1.1K', nightly: 3370, total: 6740, badge: '已排除・半島', note: '12/24 NT$3,370/晚；100% 禁菸＋無賭場＋雅辰對面，但金沙 ⇄ 威尼斯人接駁車 21:30 收班。' },
       { id: 'sintra', name: '澳門新麗華酒店', en: 'Hotel Sintra', stars: 3, rating: 4.0, reviews: '599', nightly: 2853, total: 5706, badge: '半島省預算', note: '大三巴／議事亭旁，機能極佳；搭車去雅辰約 5–10 分鐘。' },
       { id: 'goldendragon', name: '澳門金龍酒店', en: 'Hotel Golden Dragon', stars: 4, rating: 4.0, reviews: '579', nightly: 3236, total: 6472, badge: '半島近婚宴', note: '步行就到雅辰與外港碼頭；附設賭場，建議備註高樓層無菸房。' },
-      { id: 'royal', name: '澳門皇都酒店', en: 'Hotel Royal Macau', stars: 5, rating: 4.3, reviews: '1.8K', nightly: 3277, total: 6554, badge: '半島 5 星', note: '老牌 5 星、12/21 大降價；近東望洋燈塔，有恆溫泳池，押金約 HK$500–1,000。' },
-      { id: 'harbourview', name: '勵庭海景酒店', en: 'Harbourview Hotel', stars: 4, rating: 4.3, reviews: '1.1K', nightly: 3393, total: 6786, badge: '雅辰對面', note: '就在雅辰對面（漁人碼頭旁）、無賭場環境安靜；12/21 早盤僅剩單一平台。' },
       { id: 'artyzen', name: '澳門雅辰酒店', en: 'Artyzen Grand Lapa', stars: 5, rating: 4.5, reviews: '2.0K', nightly: 4978, total: 9956, badge: '婚宴本館', note: '婚宴地點直接入住，翻新後舒適度高、免移動，結束立刻回房。' },
     ];
 
@@ -328,58 +371,58 @@
       {
         day: 1,
         dateLabel: '12/26（六）',
-        theme: '早班抵澳・半島世遺散步・雅辰婚宴',
-        subtitle: '澳門機場 → 君怡酒店寄放行李 → 跨海逛瑪嘉烈／議事亭／大三巴 → 回君怡換裝 → 19:00 婚宴',
+        theme: '早班抵澳・半島世遺＆戀愛巷・雅辰婚宴',
+        subtitle: '澳門機場 → 駿龍酒店寄放行李 → 半島世遺＆戀愛巷 → 19:00 雅辰婚宴 → 回氹仔駿龍',
         items: [
-          { id: 'd1-1', time: '08:25–10:10', title: '台中 RMQ → 澳門 MFM（NX 671）', category: '航班', icon: 'plane', transit: '建議 06:30 前抵達台中機場澳門航空櫃台', detail: '長榮共掛 BR 3499，實際由澳門航空執飛（A321）。入境記得準備護照，台灣旅客可免簽停留 30 天。' },
-          { id: 'd1-2', time: '10:30–11:15', title: '機場前往氹仔君怡酒店寄放行李', category: '交通', icon: 'car', transit: '計程車約 10 分鐘（機場上車加收 MOP 8）；或搭輕軌氹仔線至「馬會站」步行約 5 分鐘', detail: '從澳門機場到氹仔君怡酒店距離很近，先寄放行李、換輕便鞋。可在周邊便利商店購買／儲值澳門通，再跨海進澳門半島。' },
-          { id: 'd1-3', time: '11:45–12:45', title: '午餐｜新馬路／福隆新街覓食', category: '美食', icon: 'utensils', transit: '從君怡搭巴士 11／26A／33 跨海至「新馬路／華僑」站（約 20–25 分鐘），或計程車約 15 分鐘', detail: '先來碗雲吞麵、豬扒包或茶餐廳補給體力，避開 12:30 後的排隊尖峰。' },
-          { id: 'd1-4', time: '13:00–13:30', title: '瑪嘉烈蛋撻店（馬統領圍 66 號）', category: '甜點', icon: 'coffee', transit: '從新馬路步行約 5 分鐘', detail: '週六日 10:00–18:00 營業。特別注意店家只收現金，剛出爐外皮超酥、內餡滑嫩。' },
-          { id: 'd1-5', time: '13:45–16:00', title: '議事亭前地 → 玫瑰堂 → 大三巴牌坊 → 大炮台', category: '景點', icon: 'landmark', transit: '全程步行順路（沿大三巴街上坡）', detail: '大三巴牌坊 09:00–18:00、大炮台 07:00–19:00。旁側戀愛巷適合拍粉色歐風巷景，下午光線剛好。' },
-          { id: 'd1-6', time: '16:30–18:15', title: '回氹仔君怡酒店 Check-in・梳洗換裝準備婚宴', category: '住宿', icon: 'bed-double', transit: '從新馬路搭計程車回君怡約 15 分鐘（或巴士 33／26A 約 25 分鐘），預留跨海車程', detail: '辦理入住、梳洗換裝並檢查婚宴紅包（港幣現金）與喜帖地址。建議約 18:20–18:30 出發前往雅辰酒店。' },
-          { id: 'd1-7', time: '19:00–22:00', title: '婚宴｜澳門雅辰酒店・蘫泰國餐廳', category: '重點', icon: 'heart', transit: '從君怡搭計程車跨海直達友誼大馬路 956-1110 號（約 15–20 分鐘）；散場同樣搭計程車回君怡', detail: 'Naam Thai Restaurant 泰國料理婚宴。結束後若還有餘裕，可順路到對面金沙（Sands）或漁人碼頭散步看海，再搭車回氹仔休息。' },
+          { id: 'd1-1', time: '08:25–10:10', title: '台中 RMQ → 澳門 MFM（NX 671）', category: '航班', icon: 'plane', transit: '建議 06:30 前抵達台中機場澳門航空櫃台', detail: '長榮共掛 BR 3499，實際由澳門航空執飛（A321）。落地開啟台哥大原號漫遊（VoLTE＋數據漫遊），台灣旅客免簽停留 30 天。' },
+          { id: 'd1-2', time: '10:30–11:15', title: '機場前往氹仔駿龍酒店寄放行李', category: '交通', icon: 'car', transit: '計程車約 10 分鐘（機場上車加收 MOP 8）；或搭輕軌氹仔線至「馬會站」步行約 5 分鐘', detail: '先至氹仔沙維斯街 36–58 號駿龍酒店寄放行李、換輕便鞋；樓下即有 24 小時超市與超商，可先買／儲值澳門通或換零錢。' },
+          { id: 'd1-3', time: '11:45–12:45', title: '午餐｜新馬路／福隆新街覓食', category: '美食', icon: 'utensils', transit: '從駿龍搭巴士 11／26A／33 跨海至「新馬路／華僑」站（約 20–25 分鐘），或計程車約 15 分鐘', detail: '先來碗雲吞麵、豬扒包或茶餐廳補給體力，避開 12:30 後的排隊尖峰。' },
+          { id: 'd1-4', time: '13:00–13:30', title: '瑪嘉烈蛋撻店（馬統領圍 66 號）', category: '甜點', icon: 'coffee', transit: '從新馬路步行約 5 分鐘', detail: '週六日 10:00–18:00 營業，約 MOP 11/顆（6 顆盒裝 MOP 65）。店家只收現金，剛出爐外皮超酥、內餡滑嫩。' },
+          { id: 'd1-5', time: '13:45–16:00', title: '議事亭前地 → 玫瑰堂 → 大三巴牌坊 → 戀愛巷 → 大炮台', category: '景點', icon: 'landmark', transit: '全程步行順路（戀愛巷就在大三巴牌坊旁約 50 公尺）', detail: '大三巴 09:00–18:00、大炮台 07:00–19:00。順遊「戀愛巷（Travessa da Paixão，葡文原意為耶穌受難）」粉黃葡式石板巷，可框住大三巴拍照，周邊有文創小店與咖啡館。' },
+          { id: 'd1-6', time: '16:30–18:15', title: '回氹仔駿龍酒店 Check-in・梳洗換裝準備婚宴', category: '住宿', icon: 'bed-double', transit: '從新馬路搭計程車回駿龍約 15 分鐘（或巴士 33／26A 約 25 分鐘），預留跨海車程', detail: '辦理入住需付 MOP 500 現金押金（退房當場退還），並再次確認「保證禁菸房」與高樓層。檢查婚宴紅包（港幣現金）與喜帖地址，約 18:20–18:30 出發赴宴。' },
+          { id: 'd1-7', time: '19:00–21:30', title: '婚宴｜澳門雅辰酒店・蘫泰國餐廳', category: '重點', icon: 'heart', transit: '去程由駿龍搭計程車至友誼大馬路 956–1110 號（約 15 分鐘）；21:00–21:30 散場回氹仔搭計程車約 15 分鐘（MOP 80–100）或公車約 25 分鐘', detail: 'Naam Thai Restaurant 泰國料理婚宴。若想搭對面澳門金沙往威尼斯人的免費發財車，注意末班車為 21:30（每 17–20 分鐘一班）；散場直接搭計程車回駿龍最輕鬆。' },
         ]
       },
       {
         day: 2,
         dateLabel: '12/27（日）',
         theme: '南灣與澳門塔・氹仔官也街・路氹夜景＆賭場初體驗',
-        subtitle: '君怡搭輕軌至媽閣廟／鄭家大屋 → 旅遊塔 → 官也街安德魯蛋撻 → 威尼斯人／倫敦人 → 近距離回君怡',
+        subtitle: '駿龍步行搭輕軌至媽閣廟 → 旅遊塔 → 官也街 → 路氹金光大道夜逛（可待到 21:30 後）→ 5–10 分回駿龍',
         items: [
-          { id: 'd2-1', time: '09:30–11:30', title: '媽閣廟 → 鄭家大屋（澳門半島西南側）', category: '景點', icon: 'landmark', transit: '從君怡步行至輕軌「馬會站」搭至「媽閣站」（直達約 10 分鐘），或搭巴士 11／26／MT4', detail: '媽閣廟 07:00–18:00；鄭家大屋 10:00–18:00。感受香火鼎盛與中西合璧嶺南老宅，早上人少舒服。' },
+          { id: 'd2-1', time: '09:30–11:30', title: '媽閣廟 → 鄭家大屋（澳門半島西南側）', category: '景點', icon: 'landmark', transit: '從駿龍步行約 5 分鐘至輕軌「馬會站」直達「媽閣站」（約 10 分鐘），或搭巴士 11／26／MT4', detail: '媽閣廟 07:00–18:00；鄭家大屋 10:00–18:00。感受香火鼎盛與中西合璧嶺南老宅，早上人少舒服。' },
           { id: 'd2-2', time: '12:00–13:30', title: '澳門旅遊塔（58F 觀光廊／南灣午餐）', category: '景點', icon: 'compass', transit: '從媽閣站搭巴士 60／65 或計程車約 5 分鐘', detail: '觀光層離地 223 公尺（58 樓室內、61 樓戶外）。若想體驗空中漫步或笨豬跳建議事先預約。' },
-          { id: 'd2-3', time: '14:00–16:30', title: '氹仔官也街｜安德魯餅店＆在地小吃', category: '美食', icon: 'utensils', transit: '從旅遊塔搭計程車過西灣大橋約 10–15 分鐘，或搭巴士 26／MT4 回氹仔', detail: '官也街安德魯餅店（9 號）每日 09:00–21:00 營業，必吃現烤葡撻；順遊龍環葡韻拍薄荷綠葡式住宅。' },
+          { id: 'd2-3', time: '14:00–16:30', title: '氹仔官也街｜安德魯餅店＆文創小物', category: '美食', icon: 'utensils', transit: '從旅遊塔搭計程車過西灣大橋約 10–15 分鐘，或搭巴士 26／MT4 回氹仔', detail: '官也街安德魯餅店（09:00–21:00）必吃現烤葡撻（MOP 11/顆）；順遊龍環葡韻拍薄荷綠葡式住宅，也可先看葡式藍白磁磚杯墊與復古雙語路牌磁鐵。' },
           { id: 'd2-4', time: '17:00–19:30', title: '路氹金光大道散步（威尼斯人・倫敦人・巴黎人）', category: '景點', icon: 'camera', transit: '從官也街步行約 10–15 分鐘（有步行系統）', detail: '傍晚點燈後是澳門最華麗的時段，大本鐘、艾菲爾鐵塔與室內運河一次拍滿。' },
-          { id: 'd2-5', time: '19:45–21:45', title: '晚餐＋賭場新手初體驗（帶護照＆港幣）', category: '體驗', icon: 'sparkles', transit: '就在度假村內移動', detail: '先領取設好的娛樂金（HKD），可從老虎機或電子百家樂開始體驗；記得禁拍錄影、冷氣強多穿薄外套。' },
-          { id: 'd2-6', time: '22:00', title: '返回氹仔君怡酒店休息', category: '交通', icon: 'bus', transit: '搭計程車回君怡約 5–10 分鐘，或搭輕軌至「馬會站」／巴士 26A／33／MT4（免跨海）', detail: '住氹仔逛完路氹不用再搭跨海接駁車回半島，快速回飯店整理戰利品、保留最後一天體力。' },
+          { id: 'd2-5', time: '19:45–22:00', title: '晚餐＋看秀夜景＆賭場新手初體驗（帶護照＆港幣）', category: '體驗', icon: 'sparkles', transit: '就在路氹度假村內移動，可輕鬆逛到 21:30 以後免趕跨海車', detail: '先領取設好的娛樂金（HKD），可從老虎機或電子百家樂開始體驗；記得禁拍錄影、冷氣強多穿薄外套。' },
+          { id: 'd2-6', time: '22:00', title: '返回氹仔駿龍酒店休息', category: '交通', icon: 'bus', transit: '搭計程車回駿龍僅約 5–10 分鐘，或搭輕軌至「馬會站」／巴士 26A／33／MT4（免跨海）', detail: '住氹仔無末班接駁車壓力！樓下還有 24 小時超市與超商，隨時能補買飲料宵夜。' },
         ]
       },
       {
         day: 3,
         dateLabel: '12/28（一）',
-        theme: '東望洋燈塔・伴手禮採買・漁人碼頭・晚班機返台',
-        subtitle: '君怡退房寄放行李 → 跨海逛東望洋燈塔／買伴手禮／漁人碼頭 → 回君怡拿行李 → 18:15 到機場',
+        theme: '彈性補行程・17:00 買安德魯蛋塔・晚班機返台',
+        subtitle: '駿龍退房寄放行李 → 半島燈塔／無肉伴手禮 → 約 17:00 買安德魯蛋塔 → 回駿龍取行李 → 赴機場',
         items: [
-          { id: 'd3-1', time: '09:30–10:15', title: '悠閒早餐＆辦理退房（行李寄放君怡櫃台）', category: '住宿', icon: 'luggage', transit: '晚班機 20:25 才起飛，退房後把大行李留在君怡櫃台輕裝出門', detail: '退房並確認寄放行李領取憑證，傍晚逛完半島再順路回君怡領行李前往機場。' },
-          { id: 'd3-2', time: '10:30–12:00', title: '東望洋砲台・東望洋燈塔俯瞰半島', category: '景點', icon: 'landmark', transit: '從君怡搭計程車跨海至松山纜車站約 15–20 分鐘；或搭巴士 22／25／25B 至二龍喉公園轉纜車', detail: '燈塔區 10:00–17:00（週一澳門博物館休館，改走室外燈塔與瘋堂斜巷文青街區剛剛好！）。' },
+          { id: 'd3-1', time: '09:30–10:15', title: '悠閒早餐＆辦理退房（行李寄放駿龍櫃台）', category: '住宿', icon: 'luggage', transit: '退房當場領回 MOP 500 押金現金，大行李寄放櫃台輕裝出門', detail: '晚班機 20:25 才起飛，整天行程很彈性；確認寄放行李領取憑證後，跨海進半島補完想逛的點。' },
+          { id: 'd3-2', time: '10:30–12:00', title: '東望洋砲台・東望洋燈塔俯瞰半島（彈性補行程）', category: '景點', icon: 'landmark', transit: '從駿龍搭計程車跨海至松山纜車站約 15–20 分鐘；或搭巴士 22／25／25B 至二龍喉公園轉纜車', detail: '燈塔區 10:00–17:00（週一澳門博物館休館，改走室外燈塔與瘋堂斜巷文青街區剛剛好！）。' },
           { id: 'd3-3', time: '12:30–14:00', title: '午餐｜在地茶餐廳或葡國菜收尾', category: '美食', icon: 'utensils', transit: '半島市區步行（二龍喉／水坑尾／新馬路一帶）', detail: '推薦東望洋周邊茶餐廳、花道葡國餐廳，或是新馬路老店再吃最後一頓道地餐點。' },
-          { id: 'd3-4', time: '14:15–16:00', title: '伴手禮最後採買（鉅記／咀香園）＆把澳幣零錢花光', category: '購物', icon: 'shopping-bag', transit: '新馬路／議事亭前地一帶步行', detail: '杏仁餅、蛋捲、肉乾（肉類注意台灣海關入境規定，切勿帶肉製品回台灣！）。' },
-          { id: 'd3-5', time: '16:15–17:30', title: '漁人碼頭古羅馬競技場散步・回君怡拿行李', category: '景點', icon: 'camera', transit: '從漁人碼頭搭計程車跨海回君怡約 15 分鐘（建議 17:10 前出發領行李）', detail: '傍晚吹海風拍照超舒服，看完夕陽直接回氹仔君怡酒店領取寄放行李。' },
-          { id: 'd3-6', time: '17:45–18:15', title: '從君怡前往澳門機場（建議起飛前 2 小時報到）', category: '交通', icon: 'car', transit: '計程車約 10 分鐘直達機場；或從輕軌「馬會站」搭至「機場站」約 12 分鐘', detail: '住氹仔離機場近、不怕跨海下班車潮，提早到機場辦登機與安檢，也能順便逛最後免稅店。' },
-          { id: 'd3-7', time: '20:25–22:00', title: '澳門 MFM → 台中 RMQ（NX 674）', category: '航班', icon: 'plane', transit: '直飛 1h35m（A320）', detail: '平安返抵台中清泉崗機場，結束充實的 3 天 2 夜澳門婚宴之旅。' },
+          { id: 'd3-4', time: '14:15–16:15', title: '無肉伴手禮採買＆漁人碼頭彈性散步', category: '購物', icon: 'shopping-bag', transit: '新馬路／議事亭前地一帶步行，視時間順遊漁人碼頭', detail: '推薦耐放無肉款：晃記／鉅記無肉杏仁餅、永吉甘草檸檬、車厘哥夫花生紐結糖、鉅記花生脆糖、復古路牌磁鐵。嚴禁肉乾／肉鬆蛋捲／鳳凰捲／雞仔餅（台灣海關首犯罰 20 萬）！' },
+          { id: 'd3-5', time: '16:45–17:20', title: '約 17:00 買安德魯蛋塔帶回台灣（官也街店或威尼斯人店）', category: '重點', icon: 'coffee', transit: '從半島搭計程車回氹仔官也街約 15 分鐘（安德魯官也街店 09:00–21:00／威尼斯人店 10:00–22:30）', detail: '重要：澳門機場買不到安德魯或瑪嘉烈！全熟烘焙無肉可帶回台、建議手提上機（6 顆盒裝 MOP 65）。冷藏 3–4 天壓線到 1/1，回家用氣炸鍋或烤箱 160–180°C 回烤 3–5 分鐘。' },
+          { id: 'd3-6', time: '17:30–18:15', title: '回駿龍酒店取行李 → 前往澳門機場（起飛前 2 小時報到）', category: '交通', icon: 'car', transit: '官也街回駿龍約 5 分鐘；駿龍搭計程車至機場約 10 分鐘，或輕軌「馬會站」→「機場站」約 12 分鐘', detail: '住氹仔離機場超近、不怕跨海下班車潮！取行李後直奔機場辦登機與安檢，花光剩餘澳幣零錢。' },
+          { id: 'd3-7', time: '20:25–22:00', title: '澳門 MFM → 台中 RMQ（NX 674）', category: '航班', icon: 'plane', transit: '直飛 1h35m（A320）', detail: '平安返抵台中清泉崗機場，結束充實的 3 天 2 夜澳門婚宴獨旅。' },
         ]
       }
     ];
 
     const CHECKLIST_ITEMS = [
       { id: 'c1', text: '確認護照效期超過 6 個月（已核對 2028-05-21，OK）' },
-      { id: 'c2', text: '存好澳門航空 NX 671／NX 674 電子機票與飯店確認信' },
-      { id: 'c3', text: '換好港幣現金（婚宴紅包 NT$6,300 等值＋賭場娛樂金＋零用）' },
-      { id: 'c4', text: '購買澳門網卡或開通 eSIM（12/26–12/28 三天流量）' },
+      { id: 'c2', text: '存好澳門航空 NX 671／NX 674 電子機票與駿龍酒店確認信（確認「保證禁菸房」＋高樓層備註）' },
+      { id: 'c3', text: '預約台灣大哥大原號漫遊（12/26 生效，2GB NT$249／5GB NT$499）並開啟手機「VoLTE」與「數據漫遊」' },
+      { id: 'c4', text: '備妥港幣現金（婚宴紅包 NT$6,300 等值＋賭場娛樂金）與少量澳門幣現金（含駿龍押金 MOP 500）' },
       { id: 'c5', text: '準備婚宴穿搭＋薄外套（賭場與餐廳冷氣偏強）' },
-      { id: 'c6', text: '帶轉接頭（澳門多為英式三孔插座，飯店偶有萬用孔）' },
-      { id: 'c7', text: '回程伴手禮避開含肉製品（肉乾／肉鬆不可帶入台灣）' },
-      { id: 'c8', text: '行動電源放隨身行李（勿託運）' },
+      { id: 'c6', text: '帶英式三孔轉接頭＋行動電源（行動電源務必放隨身行李、勿託運）' },
+      { id: 'c7', text: '伴手禮海關無肉檢核：嚴禁肉乾、肉鬆蛋捲、鳳凰捲、肉切酥、含肉杏仁餅、雞仔餅、半熟／生乳甜點' },
+      { id: 'c8', text: '回程 12/28 約 17:00 先買安德魯蛋塔（機場買不到！全熟無肉建議手提上機）' },
     ];
 
     function loadState() {
@@ -387,7 +430,7 @@
         activeDay: 'all',
         doneItems: {},
         doneChecks: {},
-        selectedHotel: 'grandview',
+        selectedHotel: 'granddragon',
         dailyBudget: 6000,
         casinoHkd: 500,
         redEnv: 6300,
@@ -707,7 +750,7 @@
         '澳門 3 天 2 夜航班資訊（澳門航空・NT$7,980 已訂）',
         '去程 2026/12/26（六）：NX 671 RMQ 08:25 → MFM 10:10（A321）',
         '回程 2026/12/28（一）：NX 674 MFM 20:25 → RMQ 22:00（A320）',
-        '住宿：澳門君怡酒店（氹仔・柯維納馬路，近輕軌馬會站）',
+        '住宿：澳門駿龍酒店（氹仔沙維斯街 36–58 號，近輕軌馬會站・入住押金 MOP 500）',
         '婚宴：2026/12/26 19:00 澳門雅辰酒店・蘫泰國餐廳',
       ].join('\n');
       if (navigator.clipboard && navigator.clipboard.writeText) {
