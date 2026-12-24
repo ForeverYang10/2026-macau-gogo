@@ -317,10 +317,11 @@
             <div class="w-9 h-9 rounded-xl bg-red-100 text-red-800 flex items-center justify-center mb-3">
               <i data-lucide="shield-alert" class="w-5 h-5"></i>
             </div>
-            <h3 class="font-bold text-stone-900 mb-2">伴手禮＆海關無肉雷區</h3>
+            <h3 class="font-bold text-stone-900 mb-2">必買手信＆海關無肉雷區</h3>
             <ul class="text-sm text-stone-600 space-y-1.5 leading-relaxed">
-              <li>• <strong>耐放無肉推薦</strong>：晃記／鉅記<strong>無肉杏仁餅</strong>、永吉<strong>甘草檸檬</strong>、車厘哥夫花生紐結糖、鉅記花生脆糖。</li>
-              <li>• <strong>非食物好物</strong>：葡式磁磚杯墊、<strong>復古雙語路牌磁鐵</strong>、城市星巴克杯、波特酒（託運免稅 1.5L）。</li>
+              <li>• <strong><a href="https://www.google.com/maps/search/?api=1&query=%E6%B0%B8%E5%90%89%E6%AA%B8%E6%AA%AC+%E6%BE%B3%E9%96%80" target="_blank" rel="noopener noreferrer" class="text-amber-700 underline decoration-amber-400 underline-offset-2 hover:text-amber-900">永吉檸檬「甘草檸檬」</a></strong>：酸甜回甘耐放，送長輩／辦公室超受歡迎（半島本店，近新馬路／議事亭）。</li>
+              <li>• <strong><a href="https://www.google.com/maps/search/?api=1&query=%E8%BB%8A%E5%8E%98%E5%93%A5%E5%A4%AB%E7%B4%90%E7%B5%90%E7%B3%96+%E5%AE%98%E4%B9%9F%E8%A1%97" target="_blank" rel="noopener noreferrer" class="text-amber-700 underline decoration-amber-400 underline-offset-2 hover:text-amber-900">車厘哥夫「花生紐結糖」</a></strong>：奶香濃不黏牙、常溫密封耐放好塞行李（官也街有分店）。</li>
+              <li>• <strong><a href="https://www.google.com/maps/search/?api=1&query=%E9%89%85%E8%A8%98%E6%89%8B%E4%BF%A1+%E6%BE%B3%E9%96%80" target="_blank" rel="noopener noreferrer" class="text-amber-700 underline decoration-amber-400 underline-offset-2 hover:text-amber-900">鉅記「花生脆糖」</a></strong>：香脆不甜膩、比蛋捲不易碎，適合當過年／元旦零嘴（另可買晃記／鉅記無肉杏仁餅、復古路牌磁鐵）。</li>
               <li>• <strong class="text-red-700">嚴禁帶回台（首犯罰 20 萬／再犯 100 萬）</strong>：肉乾、肉鬆蛋捲、鳳凰捲、肉切酥、含肉杏仁餅、雞仔餅、半熟／生乳甜點。</li>
             </ul>
           </div>
@@ -357,14 +358,18 @@
     const FLIGHT_COST = 7980;
     const STORAGE_KEY = 'macau_trip_2026_state_v3';
 
+    function mapUrl(query) {
+      return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(query);
+    }
+
     const HOTELS = [
-      { id: 'granddragon', name: '澳門駿龍酒店', en: 'Grand Dragon Hotel', stars: 4, rating: 4.2, reviews: 'Booking 8.6／Trip 9.3', nightly: 3186, total: 6372, badge: '拍板入住・氹仔', note: '氹仔沙維斯街 36–58 號（2021 翻修）；樓下 24H 超市超商、步行 5 分至輕軌馬會站；已過免費取消，務必確認保證禁菸高樓層，入住押金 MOP 500 現金（退房退還）。' },
-      { id: 'grandview', name: '澳門君怡酒店', en: 'Grandview Hotel Macau', stars: 4, rating: 4.1, reviews: '1.4K', nightly: 3148, total: 6296, badge: '已排除・氹仔', note: '12/24 NT$3,148/晚；近馬會輕軌站，但禁菸樓層少、吸菸房與菸味風險高而排除。' },
-      { id: 'royal', name: '澳門皇都酒店', en: 'Hotel Royal Macau', stars: 5, rating: 4.3, reviews: '1.8K', nightly: 3257, total: 6514, badge: '已排除・半島', note: '12/24 NT$3,257/晚；官方 5 星 CP 值高、近東望洋燈塔，但為半島動線。' },
-      { id: 'harbourview', name: '勵庭海景酒店', en: 'Harbourview Hotel', stars: 4, rating: 4.3, reviews: '1.1K', nightly: 3370, total: 6740, badge: '已排除・半島', note: '12/24 NT$3,370/晚；100% 禁菸＋無賭場＋雅辰對面，但金沙 ⇄ 威尼斯人接駁車 21:30 收班。' },
-      { id: 'sintra', name: '澳門新麗華酒店', en: 'Hotel Sintra', stars: 3, rating: 4.0, reviews: '599', nightly: 2853, total: 5706, badge: '半島省預算', note: '大三巴／議事亭旁，機能極佳；搭車去雅辰約 5–10 分鐘。' },
-      { id: 'goldendragon', name: '澳門金龍酒店', en: 'Hotel Golden Dragon', stars: 4, rating: 4.0, reviews: '579', nightly: 3236, total: 6472, badge: '半島近婚宴', note: '步行就到雅辰與外港碼頭；附設賭場，建議備註高樓層無菸房。' },
-      { id: 'artyzen', name: '澳門雅辰酒店', en: 'Artyzen Grand Lapa', stars: 5, rating: 4.5, reviews: '2.0K', nightly: 4978, total: 9956, badge: '婚宴本館', note: '婚宴地點直接入住，翻新後舒適度高、免移動，結束立刻回房。' },
+      { id: 'granddragon', name: '澳門駿龍酒店', en: 'Grand Dragon Hotel', mapQuery: '澳門駿龍酒店 Grand Dragon Hotel Macau', stars: 4, rating: 4.2, reviews: 'Booking 8.6／Trip 9.3', nightly: 3186, total: 6372, badge: '拍板入住・氹仔', note: '氹仔沙維斯街 36–58 號（2021 翻修）；樓下 24H 超市超商、步行 5 分至輕軌馬會站；已過免費取消，務必確認保證禁菸高樓層，入住押金 MOP 500 現金（退房退還）。' },
+      { id: 'grandview', name: '澳門君怡酒店', en: 'Grandview Hotel Macau', mapQuery: '澳門君怡酒店 Grandview Hotel Macau', stars: 4, rating: 4.1, reviews: '1.4K', nightly: 3148, total: 6296, badge: '已排除・氹仔', note: '12/24 NT$3,148/晚；近馬會輕軌站，但禁菸樓層少、吸菸房與菸味風險高而排除。' },
+      { id: 'royal', name: '澳門皇都酒店', en: 'Hotel Royal Macau', mapQuery: '澳門皇都酒店 Hotel Royal Macau', stars: 5, rating: 4.3, reviews: '1.8K', nightly: 3257, total: 6514, badge: '已排除・半島', note: '12/24 NT$3,257/晚；官方 5 星 CP 值高、近東望洋燈塔，但為半島動線。' },
+      { id: 'harbourview', name: '勵庭海景酒店', en: 'Harbourview Hotel', mapQuery: '澳門勵庭海景酒店 Harbourview Hotel Macau', stars: 4, rating: 4.3, reviews: '1.1K', nightly: 3370, total: 6740, badge: '已排除・半島', note: '12/24 NT$3,370/晚；100% 禁菸＋無賭場＋雅辰對面，但金沙 ⇄ 威尼斯人接駁車 21:30 收班。' },
+      { id: 'sintra', name: '澳門新麗華酒店', en: 'Hotel Sintra', mapQuery: '澳門新麗華酒店 Hotel Sintra Macau', stars: 3, rating: 4.0, reviews: '599', nightly: 2853, total: 5706, badge: '半島省預算', note: '大三巴／議事亭旁，機能極佳；搭車去雅辰約 5–10 分鐘。' },
+      { id: 'goldendragon', name: '澳門金龍酒店', en: 'Hotel Golden Dragon', mapQuery: '澳門金龍酒店 Hotel Golden Dragon Macau', stars: 4, rating: 4.0, reviews: '579', nightly: 3236, total: 6472, badge: '半島近婚宴', note: '步行就到雅辰與外港碼頭；附設賭場，建議備註高樓層無菸房。' },
+      { id: 'artyzen', name: '澳門雅辰酒店', en: 'Artyzen Grand Lapa', mapQuery: '澳門雅辰酒店 Artyzen Grand Lapa Macau', stars: 5, rating: 4.5, reviews: '2.0K', nightly: 4978, total: 9956, badge: '婚宴本館', note: '婚宴地點直接入住，翻新後舒適度高、免移動，結束立刻回房。' },
     ];
 
     const ITINERARY_DAYS = [
@@ -374,41 +379,41 @@
         theme: '早班抵澳・半島世遺＆戀愛巷・雅辰婚宴',
         subtitle: '澳門機場 → 駿龍酒店寄放行李 → 半島世遺＆戀愛巷 → 19:00 雅辰婚宴 → 回氹仔駿龍',
         items: [
-          { id: 'd1-1', time: '08:25–10:10', title: '台中 RMQ → 澳門 MFM（NX 671）', category: '航班', icon: 'plane', transit: '建議 06:30 前抵達台中機場澳門航空櫃台', detail: '長榮共掛 BR 3499，實際由澳門航空執飛（A321）。落地開啟台哥大原號漫遊（VoLTE＋數據漫遊），台灣旅客免簽停留 30 天。' },
-          { id: 'd1-2', time: '10:30–11:15', title: '機場前往氹仔駿龍酒店寄放行李', category: '交通', icon: 'car', transit: '計程車約 10 分鐘（機場上車加收 MOP 8）；或搭輕軌氹仔線至「馬會站」步行約 5 分鐘', detail: '先至氹仔沙維斯街 36–58 號駿龍酒店寄放行李、換輕便鞋；樓下即有 24 小時超市與超商，可先買／儲值澳門通或換零錢。' },
-          { id: 'd1-3', time: '11:45–12:45', title: '午餐｜新馬路／福隆新街覓食', category: '美食', icon: 'utensils', transit: '從駿龍搭巴士 11／26A／33 跨海至「新馬路／華僑」站（約 20–25 分鐘），或計程車約 15 分鐘', detail: '先來碗雲吞麵、豬扒包或茶餐廳補給體力，避開 12:30 後的排隊尖峰。' },
-          { id: 'd1-4', time: '13:00–13:30', title: '瑪嘉烈蛋撻店（馬統領圍 66 號）', category: '甜點', icon: 'coffee', transit: '從新馬路步行約 5 分鐘', detail: '週六日 10:00–18:00 營業，約 MOP 11/顆（6 顆盒裝 MOP 65）。店家只收現金，剛出爐外皮超酥、內餡滑嫩。' },
-          { id: 'd1-5', time: '13:45–16:00', title: '議事亭前地 → 玫瑰堂 → 大三巴牌坊 → 戀愛巷 → 大炮台', category: '景點', icon: 'landmark', transit: '全程步行順路（戀愛巷就在大三巴牌坊旁約 50 公尺）', detail: '大三巴 09:00–18:00、大炮台 07:00–19:00。順遊「戀愛巷（Travessa da Paixão，葡文原意為耶穌受難）」粉黃葡式石板巷，可框住大三巴拍照，周邊有文創小店與咖啡館。' },
-          { id: 'd1-6', time: '16:30–18:15', title: '回氹仔駿龍酒店 Check-in・梳洗換裝準備婚宴', category: '住宿', icon: 'bed-double', transit: '從新馬路搭計程車回駿龍約 15 分鐘（或巴士 33／26A 約 25 分鐘），預留跨海車程', detail: '辦理入住需付 MOP 500 現金押金（退房當場退還），並再次確認「保證禁菸房」與高樓層。檢查婚宴紅包（港幣現金）與喜帖地址，約 18:20–18:30 出發赴宴。' },
-          { id: 'd1-7', time: '19:00–21:30', title: '婚宴｜澳門雅辰酒店・蘫泰國餐廳', category: '重點', icon: 'heart', transit: '去程由駿龍搭計程車至友誼大馬路 956–1110 號（約 15 分鐘）；21:00–21:30 散場回氹仔搭計程車約 15 分鐘（MOP 80–100）或公車約 25 分鐘', detail: 'Naam Thai Restaurant 泰國料理婚宴。若想搭對面澳門金沙往威尼斯人的免費發財車，注意末班車為 21:30（每 17–20 分鐘一班）；散場直接搭計程車回駿龍最輕鬆。' },
+          { id: 'd1-1', time: '08:25–10:10', title: '台中 RMQ → 澳門 MFM（NX 671）', category: '航班', icon: 'plane', transit: '建議 06:30 前抵達台中機場澳門航空櫃台', detail: '長榮共掛 BR 3499，實際由澳門航空執飛（A321）。落地開啟台哥大原號漫遊（VoLTE＋數據漫遊），台灣旅客免簽停留 30 天。', maps: [{ label: '澳門國際機場', q: '澳門國際機場 Macau International Airport' }] },
+          { id: 'd1-2', time: '10:30–11:15', title: '機場前往氹仔駿龍酒店寄放行李', category: '交通', icon: 'car', transit: '計程車約 10 分鐘（機場上車加收 MOP 8）；或搭輕軌氹仔線至「馬會站」步行約 5 分鐘', detail: '先至氹仔沙維斯街 36–58 號駿龍酒店寄放行李、換輕便鞋；樓下即有 24 小時超市與超商，可先買／儲值澳門通或換零錢。', maps: [{ label: '澳門駿龍酒店', q: '澳門駿龍酒店 Grand Dragon Hotel Macau' }, { label: '輕軌馬會站', q: '澳門輕軌馬會站 Jockey Club Station Macau' }] },
+          { id: 'd1-3', time: '11:45–12:45', title: '午餐｜新馬路／福隆新街覓食', category: '美食', icon: 'utensils', transit: '從駿龍搭巴士 11／26A／33 跨海至「新馬路／華僑」站（約 20–25 分鐘），或計程車約 15 分鐘', detail: '先來碗雲吞麵、豬扒包或茶餐廳補給體力，避開 12:30 後的排隊尖峰。', maps: [{ label: '福隆新街', q: '福隆新街 Rua da Felicidade Macau' }] },
+          { id: 'd1-4', time: '13:00–13:30', title: '瑪嘉烈蛋撻店（馬統領圍 66 號）', category: '甜點', icon: 'coffee', transit: '從新馬路步行約 5 分鐘', detail: '週六日 10:00–18:00 營業，約 MOP 11/顆（6 顆盒裝 MOP 65）。店家只收現金，剛出爐外皮超酥、內餡滑嫩。', maps: [{ label: '瑪嘉烈蛋撻店', q: '瑪嘉烈蛋撻店 Margaret Cafe e Nata Macau' }] },
+          { id: 'd1-5', time: '13:45–16:00', title: '議事亭前地 → 玫瑰堂 → 大三巴牌坊 → 戀愛巷 → 大炮台', category: '景點', icon: 'landmark', transit: '全程步行順路（戀愛巷就在大三巴牌坊旁約 50 公尺）；順路可先買永吉檸檬本店', detail: '大三巴 09:00–18:00、大炮台 07:00–19:00。順遊「戀愛巷（Travessa da Paixão，葡文原意為耶穌受難）」粉黃葡式石板巷；新馬路／議事亭附近順路可買必買手信「永吉檸檬甘草檸檬」。', maps: [{ label: '議事亭前地', q: '議事亭前地 Senado Square Macau' }, { label: '大三巴牌坊', q: '大三巴牌坊 Ruins of St. Paul Macau' }, { label: '戀愛巷', q: '戀愛巷 Travessa da Paixão Macau' }, { label: '永吉檸檬本店', q: '永吉檸檬 澳門' }] },
+          { id: 'd1-6', time: '16:30–18:15', title: '回氹仔駿龍酒店 Check-in・梳洗換裝準備婚宴', category: '住宿', icon: 'bed-double', transit: '從新馬路搭計程車回駿龍約 15 分鐘（或巴士 33／26A 約 25 分鐘），預留跨海車程', detail: '辦理入住需付 MOP 500 現金押金（退房當場退還），並再次確認「保證禁菸房」與高樓層。檢查婚宴紅包（港幣現金）與喜帖地址，約 18:20–18:30 出發赴宴。', maps: [{ label: '澳門駿龍酒店', q: '澳門駿龍酒店 Grand Dragon Hotel Macau' }] },
+          { id: 'd1-7', time: '19:00–21:30', title: '婚宴｜澳門雅辰酒店・蘫泰國餐廳', category: '重點', icon: 'heart', transit: '去程由駿龍搭計程車至友誼大馬路 956–1110 號（約 15 分鐘）；21:00–21:30 散場回氹仔搭計程車約 15 分鐘（MOP 80–100）或公車約 25 分鐘', detail: 'Naam Thai Restaurant 泰國料理婚宴。若想搭對面澳門金沙往威尼斯人的免費發財車，注意末班車為 21:30（每 17–20 分鐘一班）；散場直接搭計程車回駿龍最輕鬆。', maps: [{ label: '澳門雅辰酒店・蘫泰國餐廳', q: '澳門雅辰酒店 蘫泰國餐廳 Naam Thai Restaurant Artyzen Grand Lapa' }] },
         ]
       },
       {
         day: 2,
         dateLabel: '12/27（日）',
         theme: '南灣與澳門塔・氹仔官也街・路氹夜景＆賭場初體驗',
-        subtitle: '駿龍步行搭輕軌至媽閣廟 → 旅遊塔 → 官也街 → 路氹金光大道夜逛（可待到 21:30 後）→ 5–10 分回駿龍',
+        subtitle: '駿龍步行搭輕軌至媽閣廟 → 旅遊塔 → 官也街（順買車厘哥夫）→ 路氹夜逛 → 5–10 分回駿龍',
         items: [
-          { id: 'd2-1', time: '09:30–11:30', title: '媽閣廟 → 鄭家大屋（澳門半島西南側）', category: '景點', icon: 'landmark', transit: '從駿龍步行約 5 分鐘至輕軌「馬會站」直達「媽閣站」（約 10 分鐘），或搭巴士 11／26／MT4', detail: '媽閣廟 07:00–18:00；鄭家大屋 10:00–18:00。感受香火鼎盛與中西合璧嶺南老宅，早上人少舒服。' },
-          { id: 'd2-2', time: '12:00–13:30', title: '澳門旅遊塔（58F 觀光廊／南灣午餐）', category: '景點', icon: 'compass', transit: '從媽閣站搭巴士 60／65 或計程車約 5 分鐘', detail: '觀光層離地 223 公尺（58 樓室內、61 樓戶外）。若想體驗空中漫步或笨豬跳建議事先預約。' },
-          { id: 'd2-3', time: '14:00–16:30', title: '氹仔官也街｜安德魯餅店＆文創小物', category: '美食', icon: 'utensils', transit: '從旅遊塔搭計程車過西灣大橋約 10–15 分鐘，或搭巴士 26／MT4 回氹仔', detail: '官也街安德魯餅店（09:00–21:00）必吃現烤葡撻（MOP 11/顆）；順遊龍環葡韻拍薄荷綠葡式住宅，也可先看葡式藍白磁磚杯墊與復古雙語路牌磁鐵。' },
-          { id: 'd2-4', time: '17:00–19:30', title: '路氹金光大道散步（威尼斯人・倫敦人・巴黎人）', category: '景點', icon: 'camera', transit: '從官也街步行約 10–15 分鐘（有步行系統）', detail: '傍晚點燈後是澳門最華麗的時段，大本鐘、艾菲爾鐵塔與室內運河一次拍滿。' },
+          { id: 'd2-1', time: '09:30–11:30', title: '媽閣廟 → 鄭家大屋（澳門半島西南側）', category: '景點', icon: 'landmark', transit: '從駿龍步行約 5 分鐘至輕軌「馬會站」直達「媽閣站」（約 10 分鐘），或搭巴士 11／26／MT4', detail: '媽閣廟 07:00–18:00；鄭家大屋 10:00–18:00。感受香火鼎盛與中西合璧嶺南老宅，早上人少舒服。', maps: [{ label: '媽閣廟', q: '媽閣廟 A-Ma Temple Macau' }, { label: '鄭家大屋', q: '鄭家大屋 Mandarin House Macau' }] },
+          { id: 'd2-2', time: '12:00–13:30', title: '澳門旅遊塔（58F 觀光廊／南灣午餐）', category: '景點', icon: 'compass', transit: '從媽閣站搭巴士 60／65 或計程車約 5 分鐘', detail: '觀光層離地 223 公尺（58 樓室內、61 樓戶外）。若想體驗空中漫步或笨豬跳建議事先預約。', maps: [{ label: '澳門旅遊塔', q: '澳門旅遊塔 Macau Tower' }] },
+          { id: 'd2-3', time: '14:00–16:30', title: '氹仔官也街｜安德魯餅店＆必買車厘哥夫紐結糖', category: '美食', icon: 'utensils', transit: '從旅遊塔搭計程車過西灣大橋約 10–15 分鐘，或搭巴士 26／MT4 回氹仔', detail: '官也街安德魯餅店（09:00–21:00）必吃現烤葡撻（MOP 11/顆）；順買必買手信「車厘哥夫花生紐結糖」（官也街分店，奶香濃不黏牙、體積小好塞行李）與「鉅記花生脆糖」，再順遊龍環葡韻。', maps: [{ label: '官也街', q: '澳門官也街 Rua do Cunha Taipa' }, { label: '安德魯官也街店', q: '安德魯餅店 官也街 Lord Stow Bakery Taipa' }, { label: '車厘哥夫官也街店', q: '車厘哥夫紐結糖 官也街' }, { label: '鉅記官也街店', q: '鉅記手信 官也街' }] },
+          { id: 'd2-4', time: '17:00–19:30', title: '路氹金光大道散步（威尼斯人・倫敦人・巴黎人）', category: '景點', icon: 'camera', transit: '從官也街步行約 10–15 分鐘（有步行系統）', detail: '傍晚點燈後是澳門最華麗的時段，大本鐘、艾菲爾鐵塔與室內運河一次拍滿。', maps: [{ label: '澳門威尼斯人', q: '澳門威尼斯人 The Venetian Macao' }, { label: '澳門倫敦人', q: '澳門倫敦人 The Londoner Macao' }] },
           { id: 'd2-5', time: '19:45–22:00', title: '晚餐＋看秀夜景＆賭場新手初體驗（帶護照＆港幣）', category: '體驗', icon: 'sparkles', transit: '就在路氹度假村內移動，可輕鬆逛到 21:30 以後免趕跨海車', detail: '先領取設好的娛樂金（HKD），可從老虎機或電子百家樂開始體驗；記得禁拍錄影、冷氣強多穿薄外套。' },
-          { id: 'd2-6', time: '22:00', title: '返回氹仔駿龍酒店休息', category: '交通', icon: 'bus', transit: '搭計程車回駿龍僅約 5–10 分鐘，或搭輕軌至「馬會站」／巴士 26A／33／MT4（免跨海）', detail: '住氹仔無末班接駁車壓力！樓下還有 24 小時超市與超商，隨時能補買飲料宵夜。' },
+          { id: 'd2-6', time: '22:00', title: '返回氹仔駿龍酒店休息', category: '交通', icon: 'bus', transit: '搭計程車回駿龍僅約 5–10 分鐘，或搭輕軌至「馬會站」／巴士 26A／33／MT4（免跨海）', detail: '住氹仔無末班接駁車壓力！樓下還有 24 小時超市與超商，隨時能補買飲料宵夜。', maps: [{ label: '澳門駿龍酒店', q: '澳門駿龍酒店 Grand Dragon Hotel Macau' }] },
         ]
       },
       {
         day: 3,
         dateLabel: '12/28（一）',
-        theme: '彈性補行程・17:00 買安德魯蛋塔・晚班機返台',
-        subtitle: '駿龍退房寄放行李 → 半島燈塔／無肉伴手禮 → 約 17:00 買安德魯蛋塔 → 回駿龍取行李 → 赴機場',
+        theme: '彈性補行程・必買手信＆17:00 安德魯蛋塔・返台',
+        subtitle: '駿龍退房寄放行李 → 半島燈塔／補買手信 → 約 17:00 買安德魯蛋塔 → 回駿龍取行李 → 赴機場',
         items: [
           { id: 'd3-1', time: '09:30–10:15', title: '悠閒早餐＆辦理退房（行李寄放駿龍櫃台）', category: '住宿', icon: 'luggage', transit: '退房當場領回 MOP 500 押金現金，大行李寄放櫃台輕裝出門', detail: '晚班機 20:25 才起飛，整天行程很彈性；確認寄放行李領取憑證後，跨海進半島補完想逛的點。' },
-          { id: 'd3-2', time: '10:30–12:00', title: '東望洋砲台・東望洋燈塔俯瞰半島（彈性補行程）', category: '景點', icon: 'landmark', transit: '從駿龍搭計程車跨海至松山纜車站約 15–20 分鐘；或搭巴士 22／25／25B 至二龍喉公園轉纜車', detail: '燈塔區 10:00–17:00（週一澳門博物館休館，改走室外燈塔與瘋堂斜巷文青街區剛剛好！）。' },
+          { id: 'd3-2', time: '10:30–12:00', title: '東望洋砲台・東望洋燈塔俯瞰半島（彈性補行程）', category: '景點', icon: 'landmark', transit: '從駿龍搭計程車跨海至松山纜車站約 15–20 分鐘；或搭巴士 22／25／25B 至二龍喉公園轉纜車', detail: '燈塔區 10:00–17:00（週一澳門博物館休館，改走室外燈塔與瘋堂斜巷文青街區剛剛好！）。', maps: [{ label: '東望洋燈塔', q: '東望洋燈塔 Guia Fortress Macau' }, { label: '松山纜車站', q: '松山纜車 Guia Cable Car Macau' }] },
           { id: 'd3-3', time: '12:30–14:00', title: '午餐｜在地茶餐廳或葡國菜收尾', category: '美食', icon: 'utensils', transit: '半島市區步行（二龍喉／水坑尾／新馬路一帶）', detail: '推薦東望洋周邊茶餐廳、花道葡國餐廳，或是新馬路老店再吃最後一頓道地餐點。' },
-          { id: 'd3-4', time: '14:15–16:15', title: '無肉伴手禮採買＆漁人碼頭彈性散步', category: '購物', icon: 'shopping-bag', transit: '新馬路／議事亭前地一帶步行，視時間順遊漁人碼頭', detail: '推薦耐放無肉款：晃記／鉅記無肉杏仁餅、永吉甘草檸檬、車厘哥夫花生紐結糖、鉅記花生脆糖、復古路牌磁鐵。嚴禁肉乾／肉鬆蛋捲／鳳凰捲／雞仔餅（台灣海關首犯罰 20 萬）！' },
-          { id: 'd3-5', time: '16:45–17:20', title: '約 17:00 買安德魯蛋塔帶回台灣（官也街店或威尼斯人店）', category: '重點', icon: 'coffee', transit: '從半島搭計程車回氹仔官也街約 15 分鐘（安德魯官也街店 09:00–21:00／威尼斯人店 10:00–22:30）', detail: '重要：澳門機場買不到安德魯或瑪嘉烈！全熟烘焙無肉可帶回台、建議手提上機（6 顆盒裝 MOP 65）。冷藏 3–4 天壓線到 1/1，回家用氣炸鍋或烤箱 160–180°C 回烤 3–5 分鐘。' },
-          { id: 'd3-6', time: '17:30–18:15', title: '回駿龍酒店取行李 → 前往澳門機場（起飛前 2 小時報到）', category: '交通', icon: 'car', transit: '官也街回駿龍約 5 分鐘；駿龍搭計程車至機場約 10 分鐘，或輕軌「馬會站」→「機場站」約 12 分鐘', detail: '住氹仔離機場超近、不怕跨海下班車潮！取行李後直奔機場辦登機與安檢，花光剩餘澳幣零錢。' },
+          { id: 'd3-4', time: '14:15–16:15', title: '必買三樣手信補貨（無肉檢核！）＆漁人碼頭散步', category: '購物', icon: 'shopping-bag', transit: '新馬路／議事亭前地一帶步行，視時間順遊漁人碼頭', detail: '確認必買三樣耐放手信：永吉檸檬「甘草檸檬」（半島本店，酸甜回甘送長輩／辦公室）、鉅記「花生脆糖」（香脆不甜膩不易碎）、車厘哥夫「花生紐結糖」（若前一天官也街還沒買）。嚴禁肉乾／肉鬆蛋捲／鳳凰捲／雞仔餅（台灣海關首犯罰 20 萬）！', maps: [{ label: '永吉檸檬本店', q: '永吉檸檬 澳門' }, { label: '鉅記手信（新馬路）', q: '鉅記手信 新馬路 澳門' }, { label: '澳門漁人碼頭', q: '澳門漁人碼頭 Macau Fisherman Wharf' }] },
+          { id: 'd3-5', time: '16:45–17:20', title: '約 17:00 買安德魯蛋塔帶回台灣（官也街店或威尼斯人店）', category: '重點', icon: 'coffee', transit: '從半島搭計程車回氹仔官也街約 15 分鐘（安德魯官也街店 09:00–21:00／威尼斯人店 10:00–22:30）', detail: '重要：澳門機場買不到安德魯或瑪嘉烈！全熟烘焙無肉可帶回台、建議手提上機（6 顆盒裝 MOP 65）；若還沒買車厘哥夫花生紐結糖也可在官也街一起買齊。', maps: [{ label: '安德魯官也街店', q: '安德魯餅店 官也街 Lord Stow Bakery Taipa' }, { label: '安德魯威尼斯人店', q: '安德魯餅店 威尼斯人 Lord Stow Bakery Venetian Macao' }, { label: '車厘哥夫官也街店', q: '車厘哥夫紐結糖 官也街' }] },
+          { id: 'd3-6', time: '17:30–18:15', title: '回駿龍酒店取行李 → 前往澳門機場（起飛前 2 小時報到）', category: '交通', icon: 'car', transit: '官也街回駿龍約 5 分鐘；駿龍搭計程車至機場約 10 分鐘，或輕軌「馬會站」→「機場站」約 12 分鐘', detail: '住氹仔離機場超近、不怕跨海下班車潮！取行李後直奔機場辦登機與安檢，花光剩餘澳幣零錢。', maps: [{ label: '澳門駿龍酒店', q: '澳門駿龍酒店 Grand Dragon Hotel Macau' }, { label: '澳門國際機場', q: '澳門國際機場 Macau International Airport' }] },
           { id: 'd3-7', time: '20:25–22:00', title: '澳門 MFM → 台中 RMQ（NX 674）', category: '航班', icon: 'plane', transit: '直飛 1h35m（A320）', detail: '平安返抵台中清泉崗機場，結束充實的 3 天 2 夜澳門婚宴獨旅。' },
         ]
       }
@@ -421,8 +426,24 @@
       { id: 'c4', text: '備妥港幣現金（婚宴紅包 NT$6,300 等值＋賭場娛樂金）與少量澳門幣現金（含駿龍押金 MOP 500）' },
       { id: 'c5', text: '準備婚宴穿搭＋薄外套（賭場與餐廳冷氣偏強）' },
       { id: 'c6', text: '帶英式三孔轉接頭＋行動電源（行動電源務必放隨身行李、勿託運）' },
-      { id: 'c7', text: '伴手禮海關無肉檢核：嚴禁肉乾、肉鬆蛋捲、鳳凰捲、肉切酥、含肉杏仁餅、雞仔餅、半熟／生乳甜點' },
-      { id: 'c8', text: '回程 12/28 約 17:00 先買安德魯蛋塔（機場買不到！全熟無肉建議手提上機）' },
+      {
+        id: 'c7',
+        text: '必買三樣耐放手信：永吉檸檬「甘草檸檬」（半島本店）、車厘哥夫「花生紐結糖」（官也街分店）、鉅記「花生脆糖」',
+        links: [
+          { label: '永吉檸檬', q: '永吉檸檬 澳門' },
+          { label: '車厘哥夫官也街', q: '車厘哥夫紐結糖 官也街' },
+          { label: '鉅記手信', q: '鉅記手信 澳門' },
+        ]
+      },
+      { id: 'c8', text: '伴手禮海關無肉檢核：嚴禁肉乾、肉鬆蛋捲、鳳凰捲、肉切酥、含肉杏仁餅、雞仔餅、半熟／生乳甜點' },
+      {
+        id: 'c9',
+        text: '回程 12/28 約 17:00 先買安德魯蛋塔（機場買不到！全熟無肉建議手提上機）',
+        links: [
+          { label: '安德魯官也街店', q: '安德魯餅店 官也街 Lord Stow Bakery Taipa' },
+          { label: '安德魯威尼斯人店', q: '安德魯餅店 威尼斯人 Lord Stow Bakery Venetian Macao' },
+        ]
+      },
     ];
 
     function loadState() {
@@ -560,6 +581,21 @@
                   <i data-lucide="navigation" class="w-3.5 h-3.5 text-stone-400 shrink-0"></i>
                   <span>${item.transit}</span>
                 </div>
+                ${item.maps && item.maps.length ? `
+                  <div class="mt-2 flex flex-wrap gap-1.5">
+                    ${item.maps.map(m => `
+                      <a
+                        href="${mapUrl(m.q)}"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-medium bg-stone-100 hover:bg-amber-100 text-stone-700 hover:text-amber-900 border border-stone-200/80 hover:border-amber-300 transition"
+                      >
+                        <i data-lucide="map-pin" class="w-3 h-3 text-amber-700 shrink-0"></i>
+                        <span>${m.label}</span>
+                      </a>
+                    `).join('')}
+                  </div>
+                ` : ''}
               </article>
             </div>
           `;
@@ -598,10 +634,11 @@
       container.innerHTML = HOTELS.map(h => {
         const selected = h.id === state.selectedHotel;
         return `
-          <button
-            type="button"
+          <div
+            role="button"
+            tabindex="0"
             data-hotel-id="${h.id}"
-            class="w-full text-left rounded-xl border p-3.5 transition flex flex-col sm:flex-row sm:items-center justify-between gap-2 ${
+            class="w-full text-left rounded-xl border p-3.5 transition cursor-pointer flex flex-col sm:flex-row sm:items-center justify-between gap-2 ${
               selected
                 ? 'bg-amber-50 border-amber-600 ring-2 ring-amber-600/20 shadow-sm'
                 : 'bg-white border-stone-200 hover:border-amber-400'
@@ -612,6 +649,18 @@
                 <span class="font-bold text-sm sm:text-base text-stone-900">${h.name}</span>
                 <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full ${selected ? 'bg-amber-700 text-white' : 'bg-stone-100 text-stone-600'}">${h.badge}</span>
                 <span class="text-xs text-stone-500">${h.stars} 星・★ ${h.rating}（${h.reviews}）</span>
+                ${h.mapQuery ? `
+                  <a
+                    href="${mapUrl(h.mapQuery)}"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onclick="event.stopPropagation()"
+                    class="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full text-[11px] font-medium bg-white/90 hover:bg-amber-100 text-amber-800 border border-amber-200 transition"
+                  >
+                    <i data-lucide="map-pin" class="w-3 h-3 shrink-0"></i>
+                    <span>地圖</span>
+                  </a>
+                ` : ''}
               </div>
               <p class="text-xs text-stone-500">${h.note}</p>
             </div>
@@ -619,18 +668,26 @@
               <div class="text-sm font-bold text-stone-900">${fmtTwd(h.total)}</div>
               <div class="text-[11px] text-stone-500">2 晚（約 ${fmtTwd(h.nightly)}／晚）</div>
             </div>
-          </button>
+          </div>
         `;
       }).join('');
 
-      container.querySelectorAll('[data-hotel-id]').forEach(btn => {
-        btn.addEventListener('click', () => {
-          state.selectedHotel = btn.dataset.hotelId;
+      container.querySelectorAll('[data-hotel-id]').forEach(card => {
+        const selectHotel = () => {
+          state.selectedHotel = card.dataset.hotelId;
           saveState();
           renderHotels();
           renderBudgetSummary();
+        };
+        card.addEventListener('click', selectHotel);
+        card.addEventListener('keydown', e => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            selectHotel();
+          }
         });
       });
+      if (window.lucide) window.lucide.createIcons();
     }
 
     function renderBudgetSummary() {
@@ -679,7 +736,25 @@
             checked ? 'bg-stone-100 border-stone-200' : 'bg-white border-stone-200 hover:border-amber-400 shadow-sm'
           }">
             <input type="checkbox" data-check-id="${c.id}" ${checked ? 'checked' : ''} class="mt-0.5 w-4 h-4 accent-amber-700 shrink-0 rounded" />
-            <span class="text-sm ${checked ? 'line-through text-stone-400' : 'text-stone-800'}">${c.text}</span>
+            <div class="min-w-0">
+              <span class="text-sm ${checked ? 'line-through text-stone-400' : 'text-stone-800'}">${c.text}</span>
+              ${c.links && c.links.length ? `
+                <div class="mt-1.5 flex flex-wrap gap-1.5">
+                  ${c.links.map(l => `
+                    <a
+                      href="${mapUrl(l.q)}"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onclick="event.stopPropagation()"
+                      class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-medium bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200/80 transition"
+                    >
+                      <i data-lucide="map-pin" class="w-3 h-3 shrink-0"></i>
+                      <span>${l.label}</span>
+                    </a>
+                  `).join('')}
+                </div>
+              ` : ''}
+            </div>
           </label>
         `;
       }).join('');
@@ -691,6 +766,7 @@
           renderChecklist();
         });
       });
+      if (window.lucide) window.lucide.createIcons();
     }
 
     // Event bindings
